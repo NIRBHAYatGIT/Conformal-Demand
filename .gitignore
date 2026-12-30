@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Data & local artifacts
+data/raw/
+data/interim/
+data/gold/
+*.duckdb
+*.duckdb.wal
+*.parquet
+mlruns/
+mlartifacts/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store

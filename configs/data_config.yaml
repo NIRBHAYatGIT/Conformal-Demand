@@ -1,0 +1,32 @@
+paths:
+  raw_m5_dir: data/raw/m5
+  gold_dir: data/gold
+  sales_parquet: data/gold/sales_daily.parquet
+  items_parquet: data/gold/items_dim.parquet
+  duckdb_path: data/gold/conformal_demand.duckdb
+
+synthetic:
+  seed: 42
+  start_date: "2024-01-01"
+  num_days: 540
+  regime_shift_days: 90
+  stores:
+    - store_id: CA_1
+      state_id: CA
+    - store_id: CA_2
+      state_id: CA
+  num_items_per_dept: 20
+  departments:
+    - dept_id: FOODS_1
+      cat_id: FOODS
+    - dept_id: HOUSEHOLD_1
+      cat_id: HOUSEHOLD
+    - dept_id: HOBBIES_1
+      cat_id: HOBBIES
+
+m5:
+  default_scope: sample
+  default_state: CA
+  default_store: CA_1
+  sample_max_items: 300
+  use_evaluation_file: true

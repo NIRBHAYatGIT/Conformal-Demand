@@ -1,0 +1,18 @@
+{
+  "project_name": "ConformalDemand",
+  "mode": "interactive",
+  "learn_as_you_go": true,
+  "compute_target": "cpu_local",
+  "workflow": {
+    "research_complete": true,
+    "commit_per_phase": true,
+    "require_tests": true,
+    "track_experiments_mlflow": true
+  },
+  "defaults": {
+    "primary_dataset": "M5 Walmart (with reproducible synthetic fallback for CI/tests)",
+    "forecast_horizon_days": 28,
+    "target_coverage_levels": [0.80, 0.90, 0.95],
+    "default_aci_gamma": 0.05
+  }
+}
